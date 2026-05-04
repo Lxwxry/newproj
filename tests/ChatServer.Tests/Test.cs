@@ -1,10 +1,9 @@
-
 using Xunit;
 
-public class BasicTests
+public class Test1
 {
     [Fact]
-    public void Test1()
+    public void AlwaysTrue()
     {
         Assert.True(true);
     }
